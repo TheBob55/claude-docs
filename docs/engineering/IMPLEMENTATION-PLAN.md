@@ -10,9 +10,23 @@ The repository contains only a `LICENSE` file. Nothing is scaffolded.
 
 ---
 
+## Status Key
+
+| Symbol | Meaning |
+|--------|---------|
+| ⬜ Not Started | Work has not begun |
+| 🔄 In Progress | Currently being worked on |
+| ✅ Done | Complete — all acceptance criteria met |
+| ⏸ Blocked | Cannot proceed; see notes in step |
+
+The iterate skill (`.claude/skills/iterate/SKILL.md`) reads and updates these statuses automatically. You can also edit them manually.
+
+---
+
 ## Build Sequence
 
 ### Step 1 — Project Scaffold
+**Status:** ⬜ Not Started  
 **Complexity:** S  
 **What:** Initialize the Next.js 14 project with TypeScript, Tailwind CSS, and ESLint.
 
@@ -29,6 +43,7 @@ pnpm create next-app claude-docs --typescript --tailwind --eslint --app --src-di
 ---
 
 ### Step 2 — Core Layout Components
+**Status:** ⬜ Not Started  
 **Complexity:** M  
 **Dependencies:** Step 1  
 **What:** Build the shell: top nav, sidebar, content area, mobile menu. No content yet — just the chrome.
@@ -48,6 +63,7 @@ Components to build:
 ---
 
 ### Step 3 — MDX Pipeline
+**Status:** ⬜ Not Started  
 **Complexity:** M  
 **Dependencies:** Step 2  
 **What:** Wire up `@next/mdx` for App Router. Configure `shiki` for syntax highlighting. Set up frontmatter parsing with `gray-matter`.
@@ -63,6 +79,7 @@ Components to build:
 ---
 
 ### Step 4 — Navigation Config + Sidebar Wiring
+**Status:** ⬜ Not Started  
 **Complexity:** S  
 **Dependencies:** Step 3  
 **What:** Create `nav.config.ts` with the full content hierarchy. Wire it to the `Sidebar` component.
@@ -76,6 +93,7 @@ Components to build:
 ---
 
 ### Step 5 — Core Content Pages (Getting Started)
+**Status:** ⬜ Not Started  
 **Complexity:** M  
 **Dependencies:** Step 4  
 **What:** Write the Getting Started section: Installation, First Run, Key Concepts. This is the highest-priority content (see [ROADMAP.md](../product/ROADMAP.md)).
@@ -93,6 +111,7 @@ Pages:
 ---
 
 ### Step 6 — Reference Section: Settings, Hooks, Slash Commands
+**Status:** ⬜ Not Started  
 **Complexity:** L  
 **Dependencies:** Step 5  
 **What:** The three highest-traffic reference pages. Each requires deep knowledge of Claude Code's feature surface.
@@ -109,6 +128,7 @@ Pages:
 ---
 
 ### Step 7 — Client-Side Search
+**Status:** ⬜ Not Started  
 **Complexity:** M  
 **Dependencies:** Step 6 (needs content to index)  
 **What:** Build the search index generation script. Implement the `SearchModal` component with `Fuse.js`.
@@ -127,6 +147,7 @@ Files:
 ---
 
 ### Step 8 — Remaining Reference + Guide Pages
+**Status:** ⬜ Not Started  
 **Complexity:** XL  
 **Dependencies:** Step 7  
 **What:** Complete the content coverage. This is the largest content effort.
@@ -147,6 +168,7 @@ Pages (in priority order):
 ---
 
 ### Step 9 — CI/CD Pipeline
+**Status:** ⬜ Not Started  
 **Complexity:** S  
 **Dependencies:** Step 1 (can be done early in parallel with content)  
 **What:** GitHub Actions workflow for PRs and main branch deploys. See [CI-CD.md](../devops/CI-CD.md).
@@ -159,6 +181,7 @@ Pages (in priority order):
 ---
 
 ### Step 10 — Polish + Launch
+**Status:** ⬜ Not Started  
 **Complexity:** M  
 **Dependencies:** Steps 8 + 9  
 **What:** Homepage, OG images, 404 page, sitemap, robots.txt, Changelog page, final accessibility pass.
